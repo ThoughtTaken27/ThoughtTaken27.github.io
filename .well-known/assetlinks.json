@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.thoughttaken27.wisdomoracle",
+        "sha256_cert_fingerprints": ["80:A1:6B:A9:73:BA:AB:D4:9A:02:AE:A1:7D:FB:6A:0A:86:4A:E9:98:C4:02:CF:9F:E5:34:6A:FD:3F:78:72:71"]
+      }
+    }]
